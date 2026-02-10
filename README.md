@@ -19,6 +19,7 @@ Then, copy the theme into your Zotero user profile folder:
     Go to your user Profile folder
         Windows users: C:\Users\User_name\AppData\Roaming\Zotero\Zotero\Profiles\user_profile.default\
         Linux (Flatpak) users: ~/.zotero/zotero/XXXXXXXX.default/
+        MacOS (Ventura+) users: ~/Library/Application Support/Zotero/Profiles/XXXXXXXX.default
     Create a folder called "chrome"
     Place the userChrome.css file of your preferred flavour in there
     Start Zotero and enjoy
